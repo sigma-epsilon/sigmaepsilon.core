@@ -18,9 +18,6 @@ __version__ = __pkg_metadata__["version"]
 __description__ = __pkg_metadata__["summary"]
 del __pkg_metadata__
 
-# catch annoying numpy/vtk future warning:
-warnings.simplefilter(action="ignore", category=FutureWarning)
-
 # If available, a local vtk-data instance will be used for examples
 SIGMAEPSILON_DATA_PATH: Optional[str] = None
 if "SIGMAEPSILON_DATA_PATH" in os.environ:
